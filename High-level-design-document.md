@@ -20,6 +20,9 @@ High-level features that we want:
    - Arena; PVE/PVP fights
    - Nursery; breed/manage pets
    - Gym; train pets (active or afk), offer pets as trainers for $$
+       - Different minigames for different stats
+       - Intelligence game: solve math equations
+       - Agility game: Flappy bird / jump over things
    - Market; buy items
    - Wilderness; forage/explore
    - Research Lab; improve other areas
